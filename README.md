@@ -62,7 +62,7 @@ pygame-ce (LGPL), pynput (LGPL), pystray (LGPL), Pillow (MIT-CMU)
 
 ## Credits
 
-Made by **[Ali azizi]** with help from Claude (Anthropic).
+Made by **[Ali azizi ]** with help from Claude (Anthropic).
 e from **Releases**, run it, then search for **Clicky** in the Start menu.
 
 ## Add sounds
